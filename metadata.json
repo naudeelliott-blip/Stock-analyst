@@ -1,0 +1,5 @@
+{
+  "name": "EquityPulse Analyst",
+  "description": "A high-end financial analysis dashboard that uses Gemini to research company financials, visualize key metrics, and manage your investment watchlist with custom summaries.",
+  "requestFramePermissions": []
+}
